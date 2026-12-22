@@ -1,0 +1,183 @@
+{
+  "provenance": {
+    "fetch_utc": "2026-12-22T02:53:42Z",
+    "series": {
+      "us_fed_debt_gdp": {
+        "fred_id": "GFDEGDQ188S",
+        "start": "1966-01-01",
+        "end": "2026-07-01",
+        "count": 243,
+        "latest": 121.526
+      },
+      "us_hh_debt_service": {
+        "fred_id": "TDSP",
+        "start": "2005-01-01",
+        "end": "2026-07-01",
+        "count": 87,
+        "latest": 11.068
+      },
+      "us_priv_credit_gdp": {
+        "fred_id": "QUSPAM770A",
+        "start": "1950-01-01",
+        "end": "2026-04-01",
+        "count": 306,
+        "latest": 142.5
+      },
+      "ca_priv_credit_gdp": {
+        "fred_id": "QCAPAM770A",
+        "start": "1955-10-01",
+        "end": "2026-04-01",
+        "count": 283,
+        "latest": 218.2
+      },
+      "us_nom_gdp": {
+        "fred_id": "GDP",
+        "start": "1950-01-01",
+        "end": "2026-07-01",
+        "count": 307,
+        "latest": 33056.203
+      },
+      "us_10y": {
+        "fred_id": "GS10",
+        "start": "1953-04-01",
+        "end": "2026-11-01",
+        "count": 884,
+        "latest": 4.97
+      },
+      "fed_funds": {
+        "fred_id": "FEDFUNDS",
+        "start": "1954-07-01",
+        "end": "2026-11-01",
+        "count": 869,
+        "latest": 3.88
+      },
+      "us_2s10s": {
+        "fred_id": "T10Y2Y",
+        "start": "1976-06-01",
+        "end": "2026-12-21",
+        "count": 12635,
+        "latest": 0.16
+      },
+      "us_hy_oas": {
+        "fred_id": "BAMLH0A0HYM2",
+        "start": "2023-12-22",
+        "end": "2026-12-18",
+        "count": 784,
+        "latest": 3.65
+      },
+      "us_ig_oas": {
+        "fred_id": "BAMLC0A0CM",
+        "start": "2023-12-22",
+        "end": "2026-12-18",
+        "count": 783,
+        "latest": 0.97
+      },
+      "us_baa_yield": {
+        "fred_id": "BAA",
+        "start": "1950-01-01",
+        "end": "2026-11-01",
+        "count": 923,
+        "latest": 6.51
+      }
+    }
+  },
+  "latest": {
+    "us_fed_debt_gdp": {
+      "date": "2026-09-30",
+      "value": 121.53
+    },
+    "us_priv_credit_gdp": {
+      "date": "2026-06-30",
+      "value": 142.5
+    },
+    "ca_priv_credit_gdp": {
+      "date": "2026-06-30",
+      "value": 218.2
+    },
+    "ca_minus_us_priv_gap_pp": 75.7,
+    "us_hh_debt_service": {
+      "date": "2026-09-30",
+      "value": 11.07
+    },
+    "us_nom_gdp_yoy": {
+      "date": "2026-09-30",
+      "value": 6.02
+    },
+    "us_10y": {
+      "date": "2026-12-31",
+      "value": 4.97
+    },
+    "g_minus_r": {
+      "date": "2026-09-30",
+      "value": 1.03
+    }
+  },
+  "credit_73y_baa": {
+    "start": "1953-06-30",
+    "end": "2026-12-31",
+    "quarters": 295,
+    "latest_bps": 154.0,
+    "median_bps": 183.0,
+    "p90_bps": 292.0,
+    "percentile": 32.2
+  },
+  "credit_3y_ice": {
+    "hy_start": "2023-12-22",
+    "hy_end": "2026-12-18",
+    "hy_obs": 784,
+    "hy_latest_bps": 365.0,
+    "hy_median_bps": 302.0,
+    "hy_p90_bps": 348.0,
+    "hy_percentile": 95.0,
+    "ig_latest_bps": 97.0,
+    "ig_median_bps": 84.0,
+    "ig_percentile": 86.5
+  },
+  "eras": [
+    {
+      "era": "1970\u20131981 Inflationary Debt Erosion",
+      "avg_fed_debt_gdp": 32.7,
+      "avg_us_priv_gdp": 96.2,
+      "avg_ca_priv_gdp": 101.4,
+      "avg_nom_gdp_yoy": 10.06,
+      "avg_us_10y": 8.37,
+      "avg_g_minus_r": 1.69
+    },
+    {
+      "era": "1982\u20132007 Secular Private Credit Expansion",
+      "avg_fed_debt_gdp": 55.0,
+      "avg_us_priv_gdp": 128.5,
+      "avg_ca_priv_gdp": 136.9,
+      "avg_nom_gdp_yoy": 5.98,
+      "avg_us_10y": 7.07,
+      "avg_g_minus_r": -1.08
+    },
+    {
+      "era": "2008\u20132019 GFC Beautiful Deleveraging (Private)",
+      "avg_fed_debt_gdp": 95.4,
+      "avg_us_priv_gdp": 156.6,
+      "avg_ca_priv_gdp": 194.4,
+      "avg_nom_gdp_yoy": 3.39,
+      "avg_us_10y": 2.57,
+      "avg_g_minus_r": 0.82
+    },
+    {
+      "era": "2020\u20132023 Pandemic Fiscal Surge & Inflation Shock",
+      "avg_fed_debt_gdp": 119.8,
+      "avg_us_priv_gdp": 157.8,
+      "avg_ca_priv_gdp": 228.3,
+      "avg_nom_gdp_yoy": 6.76,
+      "avg_us_10y": 2.34,
+      "avg_g_minus_r": 4.42
+    },
+    {
+      "era": "2024\u20132026 Late-Cycle Fiscal Dominance",
+      "avg_fed_debt_gdp": 120.6,
+      "avg_us_priv_gdp": 144.6,
+      "avg_ca_priv_gdp": 218.5,
+      "avg_nom_gdp_yoy": 5.51,
+      "avg_us_10y": 4.35,
+      "avg_g_minus_r": 1.21
+    }
+  ]
+}
