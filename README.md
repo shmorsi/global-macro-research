@@ -36,7 +36,7 @@
 | **Analysis & charts** | `src/analysis.py`, `src/robotics.py` → `outputs/results.json`, `figures/*.png` |
 | **Paper builder** | `note/build_note.py` (WeasyPrint) |
 | **Automated QA (147/147)** | `src/qa_check.py` → `outputs/qa_results.txt` |
-| **Source trace & defense pack** | [`SOURCES.md`](SOURCES.md), [`QA.md`](QA.md), [`DEFENSE_PACK.md`](DEFENSE_PACK.md) |
+| **Source trace & QA** | [`SOURCES.md`](SOURCES.md), [`QA.md`](QA.md) |
 
 ## Reproduce
 
