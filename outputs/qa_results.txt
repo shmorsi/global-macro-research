@@ -1,0 +1,149 @@
+PASS | recompute US LP 2019Q4-2026Q3 = 2.25 vs note 2.25%
+PASS | in PDF: '2.25%' (US LP 2019Q4-2026Q3)
+PASS | recompute Canada LP 2019Q4-2026Q3 = 0.39 vs note 0.39%
+PASS | in PDF: '0.39%' (Canada LP 2019Q4-2026Q3)
+PASS | recompute US TFP 2004-19 = 0.59 vs note 0.59%
+PASS | in PDF: '0.59%' (US TFP 2004-19)
+PASS | recompute US TFP 2019-25 = 1.09 vs note 1.09%
+PASS | in PDF: '1.09%' (US TFP 2019-25)
+PASS | recompute HLW US r* 2026Q3 = 1.09 vs note 1.09%
+PASS | in PDF: '1.09%' (HLW US r* 2026Q3)
+PASS | recompute HLW CA r* 2026Q3 = 1.81 vs note 1.81%
+PASS | in PDF: '1.81%' (HLW CA r* 2026Q3)
+PASS | recompute UST 10y = 4.86 vs note 4.86%
+PASS | in PDF: '4.86%' (UST 10y)
+PASS | recompute UST-GoC spread bp = 130.00 vs note 130 bp
+PASS | in PDF: '130 bp' (UST-GoC spread bp)
+PASS | in PDF: '116.4'
+PASS | in PDF: '102.7'
+PASS | in PDF: '1.54%'
+PASS | in PDF: '3.07%'
+PASS | in PDF: '1.49%'
+PASS | in PDF: '-0.84'
+PASS | in PDF: '0.16'
+PASS | in PDF: '+1.44'
+PASS | in PDF: '-2.69'
+PASS | in PDF: '1.53 pp'
+PASS | in PDF: '67%'
+PASS | in PDF: '+0.71'
+PASS | in PDF: '1.86 pp'
+PASS | in PDF: '2.59%'
+PASS | in PDF: '2.63%'
+PASS | in PDF: '0.85%'
+PASS | in PDF: '3.26%'
+PASS | in PDF: '3.88%'
+PASS | in PDF: '3.4%'
+PASS | in PDF: '2.50%'
+PASS | in PDF: '2.75%'
+PASS | in PDF: '99th'
+PASS | in PDF: '1.419'
+PASS | in PDF: '2.50 (-0.50)'
+PASS | in PDF: '3.00 (0.00)'
+PASS | in PDF: '3.90 (+0.90)'
+PASS | in PDF: '1.35 / 2.60'
+PASS | in PDF: '1.60 / 2.85'
+PASS | in PDF: '2.05 / 3.30'
+PASS | in PDF: '3.35'
+PASS | in PDF: '3.85'
+PASS | in PDF: '4.75'
+PASS | in PDF: '14 bp'
+PASS | in PDF: '130 bp'
+PASS | in PDF: '158 bp'
+PASS | in PDF: '23 bp'
+PASS | in PDF: '117 bp'
+PASS | in PDF: '60 bp'
+PASS | in PDF: '80 bp'
+PASS | recompute tech capex contrib last 4q = 1.02 vs note 1.02 pp
+PASS | in PDF: '1.02 pp' (tech capex contrib last 4q)
+PASS | recompute tech capex contrib 2015-19 = 0.30 vs note 0.30 pp
+PASS | in PDF: '0.30 pp' (tech capex contrib 2015-19)
+PASS | recompute electricity CPI y/y = 3.74 vs note 3.74%
+PASS | in PDF: '3.74%' (electricity CPI y/y)
+PASS | recompute all-items CPI y/y = 3.73 vs note 3.73%
+PASS | in PDF: '3.73%' (all-items CPI y/y)
+PASS | recompute electricity CPI avg 2015-19 = 0.52 vs note 0.52%
+PASS | in PDF: '0.52%' (electricity CPI avg 2015-19)
+PASS | recompute labour share 2019Q4 = 99.6 vs note 99.6
+PASS | in PDF: '99.6' (labour share 2019Q4)
+PASS | recompute labour share latest = 93.3 vs note 93.3
+PASS | in PDF: '93.3' (labour share latest)
+PASS | recompute US GDPpc growth 2019-25 = 1.78 vs note 1.78%
+PASS | in PDF: '1.78%' (US GDPpc growth 2019-25)
+PASS | recompute CA GDPpc growth 2019-25 = 0.12 vs note 0.12%
+PASS | in PDF: '0.12%' (CA GDPpc growth 2019-25)
+PASS | recompute CA/US GDPpc 2019 = 73.9 vs note 73.9%
+PASS | in PDF: '73.9%' (CA/US GDPpc 2019)
+PASS | recompute CA/US GDPpc 2025 = 66.8 vs note 66.8%
+PASS | in PDF: '66.8%' (CA/US GDPpc 2025)
+PASS | recompute China share US imports peak = 21.8 vs note 21.8%
+PASS | in PDF: '21.8%' (China share US imports peak)
+PASS | recompute China share US imports latest = 7.8 vs note 7.8%
+PASS | in PDF: '7.8%' (China share US imports latest)
+PASS | recompute mfg construction latest $bn = 168.6 vs note 168.6bn
+PASS | in PDF: '168.6bn' (mfg construction latest $bn)
+PASS | recompute mfg construction x 2015-19 = 2.18 vs note 2.18x
+PASS | in PDF: '2.18x' (mfg construction x 2015-19)
+PASS | recompute Spearman ageing vs density = 0.48 vs note 0.48
+PASS | in PDF: '0.48' (Spearman ageing vs density)
+PASS | in PDF (v2): '603,307'
+PASS | in PDF (v2): '354,226'
+PASS | in PDF (v2): '38,428'
+PASS | in PDF (v2): '5,079,078'
+PASS | in PDF (v2): '655,000'
+PASS | in PDF (v2): '806,000'
+PASS | in PDF (v2): '59%'
+PASS | in PDF (v2): '55%'
+PASS | in PDF (v2): '147%'
+PASS | in PDF (v2): '7,000'
+PASS | in PDF (v2): '174'
+PASS | in PDF (v2): '323'
+PASS | in PDF (v2): '242'
+PASS | in PDF (v2): '193'
+PASS | in PDF (v2): '$730bn'
+PASS | in PDF (v2): '$208.8bn'
+PASS | in PDF (v2): 'C$399mm'
+PASS | in PDF (v2): 'C$111.8bn'
+PASS | in PDF (v2): 'C$0.76'
+PASS | in PDF (v2): '13.3%'
+PASS | in PDF (v2): '9 of 10'
+PASS | in PDF (v2): '9/10'
+PASS | lit acemoglu2024.pdf PDF p.5: 'no more than 0.71% in total'
+PASS | lit acemoglu2024.pdf PDF p.5: '0.07% increase in TFP growth annually'
+PASS | lit acemoglu2024.pdf PDF p.1: 'less than 0.55%'
+PASS | lit acemoglu2024.pdf PDF p.5: 'around 1.1% over the next 10 years'
+PASS | lit oecd_miracle.pdf PDF p.4: '0.25-0.6 percentage points'
+PASS | lit oecd_miracle.pdf PDF p.11: 'capital multiplier of 1.5'
+PASS | lit oecd_miracle.pdf PDF p.11: '1-1.5 percentage points'
+PASS | lit gs2023.pdf PDF p.1: 'just under 1½pp'
+PASS | lit gs2023.pdf PDF p.13: 'around 1.5pp/year in the 10 years'
+PASS | lit gs2023.pdf PDF p.14: '0.3-3.0'
+PASS | lit gs2023.pdf PDF p.15: '7% or almost'
+PASS | lit bry_arxiv.pdf PDF p.1: 'by 15% on average'
+PASS | lit bry_arxiv.pdf PDF p.1: '5,172'
+PASS | lit bry_arxiv.pdf PDF p.3: 'increase of 30%'
+PASS | lit hlw2023.pdf PDF p.43: 'fixed at unity'
+PASS | lit hlw2023.pdf PDF p.54: '1.097'
+PASS | lit ifr_exec_2026.pdf PDF p.4: '603,307'
+PASS | lit ifr_exec_2026.pdf PDF p.4: '5,079,078'
+PASS | lit ifr_exec_2026.pdf PDF p.4: '354,226'
+PASS | lit ifr_exec_2026.pdf PDF p.4: '655,000'
+PASS | lit ifr_exec_2026.pdf PDF p.4: '806,000'
+PASS | lit ifr_exec_2026.pdf PDF p.5: '38,428 units; +12%'
+PASS | lit ifr_press_2026.pdf PDF p.14: '59% in China'
+PASS | lit ifr_press_2026.pdf PDF p.15: 'Share of Chinese suppliers at 55%'
+PASS | lit ifr_press_2026.pdf PDF p.17: 'Reshoring policy drives robot demand'
+PASS | lit ifr_press_2026.pdf PDF p.32: '7,000'
+PASS | lit ifr_press_2026.pdf PDF p.33: '174'
+PASS | lit ifr_density_2026.txt: '1,066 industrial units'
+PASS | lit ifr_density_2026.txt: '323 units'
+PASS | lit ifr_density_2026.txt: 'Canada follows with 242 units'
+PASS | lit ifr_density_2026.txt: '193 units'
+PASS | lit ifr_density_2026.txt: 'increased by 147 %'
+PASS | lit ifr_density_2026.txt: 'risen to 152 units'
+PASS | lit boc_sap2026_21.txt: '2.50% to 3.50%'
+PASS | lit boc_sap2026_21.txt: '2.25% to 3.25%'
+PASS | lit boc_sap2026_21.txt: 'supported by investment in artificial intelligence'
+PASS | lit boc_sap2026_20.txt: 'around 0.4 pps over the next 10 years in the Unite'
+PASS | lit boc_sap2026_20.txt: 'invest heavily in AI capacity in 2026'
+
+147/147 checks passed

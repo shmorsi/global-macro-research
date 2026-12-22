@@ -1,0 +1,249 @@
+{
+  "MPU4910062": {
+    "desc": "PNFB labour productivity index",
+    "first": "1987-01-01",
+    "last": "2025-01-01",
+    "n": 39
+  },
+  "MFPNFBS": {
+    "desc": "PNFB total factor productivity index",
+    "first": "1948-01-01",
+    "last": "2025-01-01",
+    "n": 78
+  },
+  "MPU4910152": {
+    "desc": "PNFB contribution of capital intensity (index)",
+    "first": "1987-01-01",
+    "last": "2025-01-01",
+    "n": 39
+  },
+  "MPU4910182": {
+    "desc": "PNFB contribution of labour composition (index)",
+    "first": "1987-01-01",
+    "last": "2025-01-01",
+    "n": 39
+  },
+  "OPHNFB": {
+    "desc": "Nonfarm business output per hour",
+    "first": "1947-01-01",
+    "last": "2026-07-01",
+    "n": 319
+  },
+  "GDPC1": {
+    "desc": "US real GDP",
+    "first": "1947-01-01",
+    "last": "2026-07-01",
+    "n": 319
+  },
+  "GDPPOT": {
+    "desc": "CBO real potential GDP",
+    "first": "1949-01-01",
+    "last": "2036-10-01",
+    "n": 352
+  },
+  "PCEPILFE": {
+    "desc": "Core PCE price index",
+    "first": "1959-01-01",
+    "last": "2026-10-01",
+    "n": 814
+  },
+  "GS10": {
+    "desc": "10-yr Treasury CMT",
+    "first": "1953-04-01",
+    "last": "2026-11-01",
+    "n": 884
+  },
+  "GS2": {
+    "desc": "2-yr Treasury CMT",
+    "first": "1976-06-01",
+    "last": "2026-11-01",
+    "n": 606
+  },
+  "DGS10": {
+    "desc": "10-yr Treasury CMT, daily",
+    "first": "1962-01-02",
+    "last": "2026-12-14",
+    "n": 16222
+  },
+  "DGS2": {
+    "desc": "2-yr Treasury CMT, daily",
+    "first": "1976-06-01",
+    "last": "2026-12-14",
+    "n": 12630
+  },
+  "DFII10": {
+    "desc": "10-yr TIPS real yield",
+    "first": "2003-01-02",
+    "last": "2026-12-14",
+    "n": 5991
+  },
+  "THREEFYTP10": {
+    "desc": "Kim-Wright 10-yr term premium",
+    "first": "1990-01-02",
+    "last": "2026-12-11",
+    "n": 9222
+  },
+  "FEDFUNDS": {
+    "desc": "Effective fed funds",
+    "first": "1954-07-01",
+    "last": "2026-11-01",
+    "n": 869
+  },
+  "EXCAUS": {
+    "desc": "CAD per USD",
+    "first": "1971-01-01",
+    "last": "2026-11-01",
+    "n": 671
+  },
+  "IRLTLT01CAM156N": {
+    "desc": "Canada long-term government bond yield (OECD)",
+    "first": "1955-01-01",
+    "last": "2026-11-01",
+    "n": 863
+  },
+  "Y034RY2Q224SBEA": {
+    "desc": "Contribution to real GDP growth: information processing equipment",
+    "first": "1947-04-01",
+    "last": "2026-07-01",
+    "n": 318
+  },
+  "B985RY2Q224SBEA": {
+    "desc": "Contribution to real GDP growth: software",
+    "first": "1959-04-01",
+    "last": "2026-07-01",
+    "n": 270
+  },
+  "MPU4910163": {
+    "desc": "PNFB contribution of IPE intensity to labour productivity",
+    "first": "1988-01-01",
+    "last": "2025-01-01",
+    "n": 38
+  },
+  "PRS85006173": {
+    "desc": "Nonfarm business labour share",
+    "first": "1947-01-01",
+    "last": "2026-07-01",
+    "n": 319
+  },
+  "CUSR0000SEHF01": {
+    "desc": "CPI electricity",
+    "first": "1952-01-01",
+    "last": "2026-11-01",
+    "n": 898
+  },
+  "LES1252881600Q": {
+    "desc": "Real median weekly earnings",
+    "first": "1979-01-01",
+    "last": "2026-07-01",
+    "n": 190
+  },
+  "A939RX0Q048SBEA": {
+    "desc": "US real GDP per capita",
+    "first": "1947-01-01",
+    "last": "2026-07-01",
+    "n": 319
+  },
+  "NYGDPPCAPKDUSA": {
+    "desc": "US GDP per capita, constant USD (World Bank)",
+    "first": "1960-01-01",
+    "last": "2025-01-01",
+    "n": 66
+  },
+  "NYGDPPCAPKDCAN": {
+    "desc": "Canada GDP per capita, constant USD (World Bank)",
+    "first": "1960-01-01",
+    "last": "2025-01-01",
+    "n": 66
+  },
+  "IMPCH": {
+    "desc": "US imports from China",
+    "first": "1985-01-01",
+    "last": "2026-10-01",
+    "n": 502
+  },
+  "IMP0004": {
+    "desc": "US imports, total (customs)",
+    "first": "1989-01-01",
+    "last": "2026-10-01",
+    "n": 454
+  },
+  "TLMFGCONS": {
+    "desc": "Construction spending: manufacturing",
+    "first": "2002-01-01",
+    "last": "2026-10-01",
+    "n": 298
+  },
+  "IPG2211S": {
+    "desc": "IP: electric power",
+    "first": "1972-01-01",
+    "last": "2026-11-01",
+    "n": 659
+  },
+  "MANEMP": {
+    "desc": "Manufacturing employment",
+    "first": "1939-01-01",
+    "last": "2026-11-01",
+    "n": 1055
+  },
+  "SPPOP65UPTOZSUSA": {
+    "desc": "Population 65+ share, USA",
+    "first": "1960-01-01",
+    "last": "2025-01-01",
+    "n": 66
+  },
+  "SPPOP65UPTOZSCAN": {
+    "desc": "Population 65+ share, CAN",
+    "first": "1960-01-01",
+    "last": "2025-01-01",
+    "n": 66
+  },
+  "SPPOP65UPTOZSCHN": {
+    "desc": "Population 65+ share, CHN",
+    "first": "1960-01-01",
+    "last": "2025-01-01",
+    "n": 66
+  },
+  "SPPOP65UPTOZSJPN": {
+    "desc": "Population 65+ share, JPN",
+    "first": "1960-01-01",
+    "last": "2025-01-01",
+    "n": 66
+  },
+  "SPPOP65UPTOZSKOR": {
+    "desc": "Population 65+ share, KOR",
+    "first": "1960-01-01",
+    "last": "2025-01-01",
+    "n": 66
+  },
+  "SPPOP65UPTOZSDEU": {
+    "desc": "Population 65+ share, DEU",
+    "first": "1960-01-01",
+    "last": "2025-01-01",
+    "n": 66
+  },
+  "SPPOP65UPTOZSSGP": {
+    "desc": "Population 65+ share, SGP",
+    "first": "1960-01-01",
+    "last": "2025-01-01",
+    "n": 66
+  },
+  "SPPOP65UPTOZSMEX": {
+    "desc": "Population 65+ share, MEX",
+    "first": "1960-01-01",
+    "last": "2025-01-01",
+    "n": 66
+  },
+  "CPIAUCSL": {
+    "desc": "US CPI",
+    "first": "1947-01-01",
+    "last": "2026-11-01",
+    "n": 958
+  },
+  "FEDTARMDLR": {
+    "desc": "FOMC SEP longer-run funds rate, median",
+    "first": "2012-01-25",
+    "last": "2026-12-09",
+    "n": 60
+  },
+  "_pulled": "2026-12-16 13:06 EST"
+}

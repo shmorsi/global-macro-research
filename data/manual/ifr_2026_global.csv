@@ -1,0 +1,15 @@
+item,value,unit,source
+global_installations_2025,603307,units,IFR WR2026 Executive Summary Industrial Robots (exec summary PDF)
+global_installations_2026f,655000,units,IFR WR2026 Executive Summary (forecast)
+global_installations_2029f,806000,units,IFR WR2026 Executive Summary (forecast)
+global_operational_stock_2025,5079078,units,IFR WR2026 Executive Summary
+china_installations_2025,354226,units,IFR WR2026 Executive Summary
+china_share_global_installations_2025,59,percent,IFR WR2026 press conference PDF p.14; press release 24 Sep 2026
+china_domestic_supplier_share_2025,55,percent,IFR press release 24 Sep 2026; press conference PDF p.15
+us_installations_2025,38428,units,IFR WR2026 Executive Summary
+global_avg_density_2025,152,robots per 10k mfg employees,IFR press release 12 Nov 2026
+china_density_growth_2020_2025,147,percent,IFR press release 12 Nov 2026
+humanoids_sold_2025,7000,units (nearly; full-size >140cm),IFR WR2026 press conference PDF p.32
+humanoid_makers,174,firms (more than 50% in China),IFR WR2026 press conference PDF p.33
+hyperscaler_capex_2026_guidance_midpoint,730,USD bn (MSFT ~170 + GOOGL 195-205 + META 135-145 + AMZN ~220; definitions differ),GridTilt 30 Oct 2026 compiling company Q3 2026 releases/calls
+hyperscaler_capex_q3_2026,208.8,USD bn (AMZN 77.3 + GOOGL 51.4 + MSFT 45.2 + META 34.9),GridTilt / Vantage 30 Oct 2026 compiling company releases

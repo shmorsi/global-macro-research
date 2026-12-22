@@ -1,0 +1,9 @@
+country,iso3,robot_density_2025,installations_2025,installations_yoy_pct,source_density,source_installations
+South Korea,KOR,1066,30200,-1,IFR press release 12 Nov 2026 para 1,IFR WR2026 press conference PDF p.14
+Singapore,SGP,873,4600,26,IFR press release 12 Nov 2026 para 1,IFR WR2026 press conference PDF p.14
+Germany,DEU,469,24800,-8,IFR press release 12 Nov 2026 para 1,IFR WR2026 press conference PDF p.14
+Japan,JPN,452,36200,-19,IFR press release 12 Nov 2026 Asia para,IFR WR2026 press conference PDF p.14
+United States,USA,323,38400,12,IFR press release 12 Nov 2026 North America para,IFR WR2026 press conference PDF p.14
+Canada,CAN,242,,,IFR press release 12 Nov 2026 North America para,not published in press materials
+China,CHN,193,354200,20,IFR press release 12 Nov 2026 China para,IFR WR2026 press conference PDF p.14
+Mexico,MEX,64,5200,-7,IFR press release 12 Nov 2026 North America para,IFR WR2026 press conference PDF p.14

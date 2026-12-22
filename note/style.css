@@ -1,0 +1,32 @@
+@page { size: Letter; margin: 0.62in 0.7in 0.7in 0.7in;
+  @bottom-left { content: "Sherif Morsi | AI, Robotics and r*: US, Canada, China | Dec 16 2026"; font: 7pt 'DejaVu Sans'; color:#777 }
+  @bottom-right { content: counter(page); font: 7pt 'DejaVu Sans'; color:#777 } }
+body { font-family: 'DejaVu Serif', Georgia, serif; font-size: 8.9pt; line-height: 1.33; color:#1b1b1b; }
+h1 { font-family:'DejaVu Sans'; color:#0B2545; font-size:19pt; margin:0 0 2pt 0; line-height:1.15 }
+h2 { font-family:'DejaVu Sans'; color:#0B2545; font-size:12pt; border-bottom:1.5px solid #0B2545; padding-bottom:2pt; margin:12pt 0 5pt 0 }
+h3 { font-family:'DejaVu Sans'; color:#13828C; font-size:9.6pt; margin:8pt 0 2pt 0 }
+.kicker { font-family:'DejaVu Sans'; font-size:8pt; letter-spacing:1px; color:#C0392B; text-transform:uppercase; font-weight:bold }
+.byline { font-family:'DejaVu Sans'; font-size:8pt; color:#555; margin-bottom:6pt }
+.view { background:#0B2545; color:#fff; padding:7pt 9pt; font-family:'DejaVu Sans'; font-size:9.3pt; line-height:1.35; margin:5pt 0 }
+.box { border:1px solid #13828C; background:#F2FAFA; padding:5pt 8pt; margin:6pt 0; font-size:8.6pt }
+.warn { border:1px solid #C0392B; background:#FDF3F2; padding:5pt 8pt; margin:6pt 0; font-size:8.6pt }
+ul { margin:2pt 0 4pt 14pt; padding:0 } li { margin-bottom:2pt }
+table { border-collapse:collapse; width:100%; font-family:'DejaVu Sans'; font-size:7.6pt; margin:4pt 0 }
+th { background:#0B2545; color:#fff; padding:3pt 4pt; text-align:left; font-weight:bold }
+td { border-bottom:0.5px solid #ccc; padding:2.5pt 4pt; vertical-align:top }
+tr:nth-child(even) td { background:#f6f7f9 }
+.num { text-align:right }
+img { width:100%; margin:3pt 0 0 0 }
+.cap { font-family:'DejaVu Sans'; font-size:8pt; font-weight:bold; color:#0B2545; margin-top:6pt }
+.pb { page-break-before: always }
+.small { font-size:7.6pt; color:#444 }
+.two { display:flex; gap:12pt } .two > div { flex:1 }
+.keynums td { font-size:7.8pt }
+
+.fig { page-break-inside: avoid } table { page-break-inside: avoid } .warn,.box { page-break-inside: avoid } h2,h3 { page-break-after: avoid }
+.fig img { width: 92%; margin-left: 4% }
+.two { display: flex; gap: 10pt; }
+.two > div { flex: 1; }
+.two img { width: 100%; }
+
+table.split { page-break-inside: auto } table.split tr { page-break-inside: avoid } thead { display: table-header-group }

@@ -1,0 +1,649 @@
+{
+  "growth_accounting": [
+    {
+      "country": "US",
+      "period": "1987-1995",
+      "labour_productivity": 1.54,
+      "capital_intensity": 0.68,
+      "labour_composition": 0.38,
+      "tfp": 0.47,
+      "residual_check": 0.0
+    },
+    {
+      "country": "US",
+      "period": "1995-2004",
+      "labour_productivity": 3.07,
+      "capital_intensity": 1.3,
+      "labour_composition": 0.26,
+      "tfp": 1.5,
+      "residual_check": -0.0
+    },
+    {
+      "country": "US",
+      "period": "2004-2019",
+      "labour_productivity": 1.56,
+      "capital_intensity": 0.68,
+      "labour_composition": 0.29,
+      "tfp": 0.59,
+      "residual_check": 0.0
+    },
+    {
+      "country": "US",
+      "period": "2019-2025",
+      "labour_productivity": 2.29,
+      "capital_intensity": 0.88,
+      "labour_composition": 0.32,
+      "tfp": 1.09,
+      "residual_check": 0.0
+    },
+    {
+      "country": "Canada",
+      "period": "1987-1995",
+      "labour_productivity": 1.18,
+      "capital_intensity": 0.89,
+      "labour_composition": 0.45,
+      "tfp": -0.17,
+      "residual_check": 0.0
+    },
+    {
+      "country": "Canada",
+      "period": "1995-2004",
+      "labour_productivity": 1.95,
+      "capital_intensity": 0.93,
+      "labour_composition": 0.32,
+      "tfp": 0.7,
+      "residual_check": -0.0
+    },
+    {
+      "country": "Canada",
+      "period": "2004-2019",
+      "labour_productivity": 0.85,
+      "capital_intensity": 0.78,
+      "labour_composition": 0.25,
+      "tfp": -0.18,
+      "residual_check": 0.0
+    },
+    {
+      "country": "Canada",
+      "period": "2019-2023",
+      "labour_productivity": 0.29,
+      "capital_intensity": 0.28,
+      "labour_composition": 0.29,
+      "tfp": -0.28,
+      "residual_check": -0.0
+    }
+  ],
+  "us_last_year": 2025,
+  "ca_last_year": 2023,
+  "ca_ict_capital_growth_1995_2004": 13.18,
+  "ca_ict_capital_growth_2004_2019": 4.24,
+  "T1": {
+    "lp_acceleration_pp": 1.53,
+    "tfp_acceleration_pp": 1.03,
+    "tfp_share_of_acceleration": 0.67,
+    "pass": true
+  },
+  "latest_quarter_common": "2026-07-01",
+  "us_lp_last_obs": "2026-07-01",
+  "ca_lp_last_obs": "2026-07-01",
+  "T2": {
+    "us_lp_2019Q4_latest": 2.25,
+    "us_lp_2004Q4_2019Q4": 1.54,
+    "difference_pp": 0.71,
+    "pass": true
+  },
+  "T3": {
+    "ca_lp_2019Q4_latest": 0.39,
+    "us_lp_same_window": 2.25,
+    "gap_pp": -1.86,
+    "pass": true
+  },
+  "ca_lp_2004Q4_2019Q4": 0.84,
+  "us_lp_1995Q4_2004Q4": 3.07,
+  "us_lp_1973Q4_1995Q4": 1.49,
+  "us_lp_yoy_latest": 2.39,
+  "ca_lp_yoy_latest": 0.08,
+  "us_lp_index_latest": 116.4,
+  "ca_lp_index_latest": 102.7,
+  "tfp_10y_latest": 0.91,
+  "tfp_growth_1948_1973": 1.86,
+  "tfp_growth_1973_1995": 0.3,
+  "tfp_growth_1995_2004": 1.5,
+  "tfp_growth_2004_2019": 0.59,
+  "tfp_growth_2019_last": 1.09,
+  "hlw_latest": {
+    "date": "2026-07-01",
+    "g_us": 2.56,
+    "g_ca": 1.96,
+    "z_us": -1.69,
+    "z_ca": -0.42,
+    "r_us": 1.09,
+    "r_ca": 1.81
+  },
+  "T5": {
+    "r_us_1995Q4": 2.59,
+    "r_us_2004Q4": 2.63,
+    "g_us_1995Q4": 2.66,
+    "g_us_2004Q4": 2.74,
+    "d_r": 0.04,
+    "d_g": 0.08,
+    "pass": true
+  },
+  "hlw_r_us_2019Q4": 1.31,
+  "hlw_r_ca_2019Q4": 1.75,
+  "hlw_corr_dr_us_ca_since1990": 0.61,
+  "T4": {
+    "full": {
+      "slope": -0.84,
+      "se": 0.6,
+      "p": 0.1616,
+      "r2": 0.05,
+      "n": 223,
+      "start": "1971-01-01",
+      "end": "2026-07-01"
+    },
+    "1971_1999": {
+      "slope": -2.69,
+      "se": 0.56,
+      "p": 0.0,
+      "r2": 0.41,
+      "n": 116,
+      "start": "1971-01-01",
+      "end": "1999-10-01"
+    },
+    "2000_2026": {
+      "slope": 1.44,
+      "se": 0.23,
+      "p": 0.0,
+      "r2": 0.38,
+      "n": 107,
+      "start": "2000-01-01",
+      "end": "2026-07-01"
+    },
+    "pass": false,
+    "robust_5y_changes": {
+      "slope": -0.28,
+      "p": 0.681,
+      "n": 11
+    }
+  },
+  "markets": {
+    "us10": {
+      "value": 4.86,
+      "date": "2026-12-14"
+    },
+    "us2": {
+      "value": 4.72,
+      "date": "2026-12-14"
+    },
+    "ca10": {
+      "value": 3.56,
+      "date": "2026-12-15"
+    },
+    "ca2": {
+      "value": 3.13,
+      "date": "2026-12-15"
+    },
+    "boc_target": {
+      "value": 2.75,
+      "date": "2026-12-15"
+    },
+    "kw_tp10": {
+      "value": 0.847,
+      "date": "2026-12-11"
+    },
+    "tips10": {
+      "value": 2.78,
+      "date": "2026-12-14"
+    },
+    "usdcad_monthly": {
+      "value": 1.419,
+      "date": "2026-11-01"
+    },
+    "effr_monthly": {
+      "value": 3.88,
+      "date": "2026-11-01"
+    },
+    "fomc_longrun_median": {
+      "value": 3.4,
+      "date": "2026-12-09"
+    },
+    "us_2s10s_bp": 14,
+    "ca_2s10s_bp": 43,
+    "ust_minus_goc_10y_bp": 130,
+    "ust_goc_10y_spread_avg_2010_2019_bp": 32,
+    "ust_goc_10y_spread_pctile_since2000": 99
+  },
+  "scenarios_c1": [
+    {
+      "scenario": "Low (Acemoglu)",
+      "c": 1.0,
+      "us_ai_tfp_pp": 0.07,
+      "us_ai_lp_pp": 0.11,
+      "us_potential_growth": 1.9,
+      "ca_ai_tfp_pp": 0.04,
+      "ca_ai_lp_pp": 0.05,
+      "ca_potential_growth": 1.35,
+      "us_d_rstar": -0.5,
+      "ca_d_rstar_domestic": -0.15,
+      "ca_d_rstar_with_50pct_us_spillover": -0.32,
+      "us_nominal_neutral": 2.5,
+      "ca_nominal_neutral": 2.6,
+      "us_10y_fair": 3.35,
+      "ca_10y_fair_domestic": 3.45,
+      "ust_goc_neutral_gap_bp": -9.75
+    },
+    {
+      "scenario": "Central (BoC/OECD)",
+      "c": 1.0,
+      "us_ai_tfp_pp": 0.4,
+      "us_ai_lp_pp": 0.6,
+      "us_potential_growth": 2.4,
+      "ca_ai_tfp_pp": 0.2,
+      "ca_ai_lp_pp": 0.3,
+      "ca_potential_growth": 1.6,
+      "us_d_rstar": 0.0,
+      "ca_d_rstar_domestic": 0.1,
+      "ca_d_rstar_with_50pct_us_spillover": 0.05,
+      "us_nominal_neutral": 3.0,
+      "ca_nominal_neutral": 2.85,
+      "us_10y_fair": 3.85,
+      "ca_10y_fair_domestic": 3.7,
+      "ust_goc_neutral_gap_bp": 15.0
+    },
+    {
+      "scenario": "High (Goldman)",
+      "c": 1.0,
+      "us_ai_tfp_pp": 1.0,
+      "us_ai_lp_pp": 1.5,
+      "us_potential_growth": 3.3,
+      "ca_ai_tfp_pp": 0.5,
+      "ca_ai_lp_pp": 0.75,
+      "ca_potential_growth": 2.05,
+      "us_d_rstar": 0.9,
+      "ca_d_rstar_domestic": 0.55,
+      "ca_d_rstar_with_50pct_us_spillover": 0.72,
+      "us_nominal_neutral": 3.9,
+      "ca_nominal_neutral": 3.3,
+      "us_10y_fair": 4.75,
+      "ca_10y_fair_domestic": 4.15,
+      "ust_goc_neutral_gap_bp": 60.0
+    }
+  ],
+  "scenarios_all": [
+    {
+      "scenario": "Low (Acemoglu)",
+      "c": 0.5,
+      "us_ai_tfp_pp": 0.07,
+      "us_ai_lp_pp": 0.11,
+      "us_potential_growth": 1.9,
+      "ca_ai_tfp_pp": 0.04,
+      "ca_ai_lp_pp": 0.05,
+      "ca_potential_growth": 1.35,
+      "us_d_rstar": -0.25,
+      "ca_d_rstar_domestic": -0.07,
+      "ca_d_rstar_with_50pct_us_spillover": -0.16,
+      "us_nominal_neutral": 2.75,
+      "ca_nominal_neutral": 2.68,
+      "us_10y_fair": 3.6,
+      "ca_10y_fair_domestic": 3.52,
+      "ust_goc_neutral_gap_bp": 7.62
+    },
+    {
+      "scenario": "Low (Acemoglu)",
+      "c": 1.0,
+      "us_ai_tfp_pp": 0.07,
+      "us_ai_lp_pp": 0.11,
+      "us_potential_growth": 1.9,
+      "ca_ai_tfp_pp": 0.04,
+      "ca_ai_lp_pp": 0.05,
+      "ca_potential_growth": 1.35,
+      "us_d_rstar": -0.5,
+      "ca_d_rstar_domestic": -0.15,
+      "ca_d_rstar_with_50pct_us_spillover": -0.32,
+      "us_nominal_neutral": 2.5,
+      "ca_nominal_neutral": 2.6,
+      "us_10y_fair": 3.35,
+      "ca_10y_fair_domestic": 3.45,
+      "ust_goc_neutral_gap_bp": -9.75
+    },
+    {
+      "scenario": "Low (Acemoglu)",
+      "c": 1.1,
+      "us_ai_tfp_pp": 0.07,
+      "us_ai_lp_pp": 0.11,
+      "us_potential_growth": 1.9,
+      "ca_ai_tfp_pp": 0.04,
+      "ca_ai_lp_pp": 0.05,
+      "ca_potential_growth": 1.35,
+      "us_d_rstar": -0.54,
+      "ca_d_rstar_domestic": -0.16,
+      "ca_d_rstar_with_50pct_us_spillover": -0.35,
+      "us_nominal_neutral": 2.46,
+      "ca_nominal_neutral": 2.59,
+      "us_10y_fair": 3.3,
+      "ca_10y_fair_domestic": 3.44,
+      "ust_goc_neutral_gap_bp": -13.22
+    },
+    {
+      "scenario": "Central (BoC/OECD)",
+      "c": 0.5,
+      "us_ai_tfp_pp": 0.4,
+      "us_ai_lp_pp": 0.6,
+      "us_potential_growth": 2.4,
+      "ca_ai_tfp_pp": 0.2,
+      "ca_ai_lp_pp": 0.3,
+      "ca_potential_growth": 1.6,
+      "us_d_rstar": 0.0,
+      "ca_d_rstar_domestic": 0.05,
+      "ca_d_rstar_with_50pct_us_spillover": 0.03,
+      "us_nominal_neutral": 3.0,
+      "ca_nominal_neutral": 2.8,
+      "us_10y_fair": 3.85,
+      "ca_10y_fair_domestic": 3.65,
+      "ust_goc_neutral_gap_bp": 20.0
+    },
+    {
+      "scenario": "Central (BoC/OECD)",
+      "c": 1.0,
+      "us_ai_tfp_pp": 0.4,
+      "us_ai_lp_pp": 0.6,
+      "us_potential_growth": 2.4,
+      "ca_ai_tfp_pp": 0.2,
+      "ca_ai_lp_pp": 0.3,
+      "ca_potential_growth": 1.6,
+      "us_d_rstar": 0.0,
+      "ca_d_rstar_domestic": 0.1,
+      "ca_d_rstar_with_50pct_us_spillover": 0.05,
+      "us_nominal_neutral": 3.0,
+      "ca_nominal_neutral": 2.85,
+      "us_10y_fair": 3.85,
+      "ca_10y_fair_domestic": 3.7,
+      "ust_goc_neutral_gap_bp": 15.0
+    },
+    {
+      "scenario": "Central (BoC/OECD)",
+      "c": 1.1,
+      "us_ai_tfp_pp": 0.4,
+      "us_ai_lp_pp": 0.6,
+      "us_potential_growth": 2.4,
+      "ca_ai_tfp_pp": 0.2,
+      "ca_ai_lp_pp": 0.3,
+      "ca_potential_growth": 1.6,
+      "us_d_rstar": 0.0,
+      "ca_d_rstar_domestic": 0.11,
+      "ca_d_rstar_with_50pct_us_spillover": 0.06,
+      "us_nominal_neutral": 3.0,
+      "ca_nominal_neutral": 2.86,
+      "us_10y_fair": 3.85,
+      "ca_10y_fair_domestic": 3.71,
+      "ust_goc_neutral_gap_bp": 14.0
+    },
+    {
+      "scenario": "High (Goldman)",
+      "c": 0.5,
+      "us_ai_tfp_pp": 1.0,
+      "us_ai_lp_pp": 1.5,
+      "us_potential_growth": 3.3,
+      "ca_ai_tfp_pp": 0.5,
+      "ca_ai_lp_pp": 0.75,
+      "ca_potential_growth": 2.05,
+      "us_d_rstar": 0.45,
+      "ca_d_rstar_domestic": 0.28,
+      "ca_d_rstar_with_50pct_us_spillover": 0.36,
+      "us_nominal_neutral": 3.45,
+      "ca_nominal_neutral": 3.02,
+      "us_10y_fair": 4.3,
+      "ca_10y_fair_domestic": 3.87,
+      "ust_goc_neutral_gap_bp": 42.5
+    },
+    {
+      "scenario": "High (Goldman)",
+      "c": 1.0,
+      "us_ai_tfp_pp": 1.0,
+      "us_ai_lp_pp": 1.5,
+      "us_potential_growth": 3.3,
+      "ca_ai_tfp_pp": 0.5,
+      "ca_ai_lp_pp": 0.75,
+      "ca_potential_growth": 2.05,
+      "us_d_rstar": 0.9,
+      "ca_d_rstar_domestic": 0.55,
+      "ca_d_rstar_with_50pct_us_spillover": 0.72,
+      "us_nominal_neutral": 3.9,
+      "ca_nominal_neutral": 3.3,
+      "us_10y_fair": 4.75,
+      "ca_10y_fair_domestic": 4.15,
+      "ust_goc_neutral_gap_bp": 60.0
+    },
+    {
+      "scenario": "High (Goldman)",
+      "c": 1.1,
+      "us_ai_tfp_pp": 1.0,
+      "us_ai_lp_pp": 1.5,
+      "us_potential_growth": 3.3,
+      "ca_ai_tfp_pp": 0.5,
+      "ca_ai_lp_pp": 0.75,
+      "ca_potential_growth": 2.05,
+      "us_d_rstar": 0.99,
+      "ca_d_rstar_domestic": 0.61,
+      "ca_d_rstar_with_50pct_us_spillover": 0.8,
+      "us_nominal_neutral": 3.99,
+      "ca_nominal_neutral": 3.36,
+      "us_10y_fair": 4.84,
+      "ca_10y_fair_domestic": 4.2,
+      "ust_goc_neutral_gap_bp": 63.5
+    }
+  ],
+  "kw_tp_used": 0.85,
+  "inflation": {
+    "us_core_pce_yoy": [
+      3.26,
+      "2026-10-01"
+    ],
+    "us_cpi_yoy": [
+      3.73,
+      "2026-11-01"
+    ],
+    "ca_cpi_yoy": [
+      2.36,
+      "2026-11-01"
+    ],
+    "ca_cpi_trim": [
+      1.7,
+      "2026-11-01"
+    ],
+    "ca_cpi_median": [
+      2.0,
+      "2026-11-01"
+    ]
+  },
+  "boc_rate_changes_since_2025": {
+    "2025-01-30": 3.0,
+    "2025-03-13": 2.75,
+    "2025-09-18": 2.5,
+    "2025-10-30": 2.25,
+    "2026-10-29": 2.5,
+    "2026-12-10": 2.75
+  },
+  "fomc_longrun_path": {
+    "2025-03-19": 3.0,
+    "2025-06-18": 3.0,
+    "2025-09-17": 3.0,
+    "2025-12-10": 3.0,
+    "2026-03-18": 3.1,
+    "2026-06-17": 3.1,
+    "2026-09-16": 3.2,
+    "2026-12-09": 3.4
+  },
+  "effr_monthly_2026": {
+    "2026-01-01": 3.64,
+    "2026-02-01": 3.64,
+    "2026-03-01": 3.64,
+    "2026-04-01": 3.64,
+    "2026-05-01": 3.63,
+    "2026-06-01": 3.63,
+    "2026-07-01": 3.63,
+    "2026-08-01": 3.63,
+    "2026-09-01": 3.75,
+    "2026-10-01": 3.88,
+    "2026-11-01": 3.88
+  },
+  "v2": {
+    "T6": {
+      "n": 8,
+      "spearman_rho": 0.48,
+      "p": 0.233,
+      "pearson_r": 0.24,
+      "pearson_p": 0.56,
+      "pass": true
+    },
+    "ifr": [
+      {
+        "country": "South Korea",
+        "robot_density_2025": 1066,
+        "installations_2025": 30200.0,
+        "age65_2025": 20.3
+      },
+      {
+        "country": "Singapore",
+        "robot_density_2025": 873,
+        "installations_2025": 4600.0,
+        "age65_2025": 14.2
+      },
+      {
+        "country": "Germany",
+        "robot_density_2025": 469,
+        "installations_2025": 24800.0,
+        "age65_2025": 23.7
+      },
+      {
+        "country": "Japan",
+        "robot_density_2025": 452,
+        "installations_2025": 36200.0,
+        "age65_2025": 30.0
+      },
+      {
+        "country": "United States",
+        "robot_density_2025": 323,
+        "installations_2025": 38400.0,
+        "age65_2025": 18.4
+      },
+      {
+        "country": "Canada",
+        "robot_density_2025": 242,
+        "installations_2025": NaN,
+        "age65_2025": 20.3
+      },
+      {
+        "country": "China",
+        "robot_density_2025": 193,
+        "installations_2025": 354200.0,
+        "age65_2025": 14.9
+      },
+      {
+        "country": "Mexico",
+        "robot_density_2025": 64,
+        "installations_2025": 5200.0,
+        "age65_2025": 8.5
+      }
+    ],
+    "ifr_global": {
+      "global_installations_2025": 603307.0,
+      "global_installations_2026f": 655000.0,
+      "global_installations_2029f": 806000.0,
+      "global_operational_stock_2025": 5079078.0,
+      "china_installations_2025": 354226.0,
+      "china_share_global_installations_2025": 59.0,
+      "china_domestic_supplier_share_2025": 55.0,
+      "us_installations_2025": 38428.0,
+      "global_avg_density_2025": 152.0,
+      "china_density_growth_2020_2025": 147.0,
+      "humanoids_sold_2025": 7000.0,
+      "humanoid_makers": 174.0,
+      "hyperscaler_capex_2026_guidance_midpoint": 730.0,
+      "hyperscaler_capex_q3_2026": 208.8
+    },
+    "us_vs_canada_density_gap_pct": 33.5,
+    "china_installs_vs_us_x": 9.2,
+    "T7": {
+      "tech_contrib_last4q_pp": 1.02,
+      "tech_contrib_2015_2019_pp": 0.3,
+      "gdp_growth_last4q": 2.3,
+      "share_of_gdp_growth_last4q_pct": 44.0,
+      "last_quarter": "2026-07-01",
+      "ipe_last4q": 0.65,
+      "software_last4q": 0.37,
+      "pass": true
+    },
+    "ipe_intensity_contrib_lp": {
+      "2019": 0.2,
+      "2020": 0.4,
+      "2021": 0.0,
+      "2022": 0.1,
+      "2023": 0.1,
+      "2024": 0.1,
+      "2025": 0.2
+    },
+    "T9": {
+      "electricity_cpi_yoy": 3.74,
+      "cpi_yoy": 3.73,
+      "month": "2026-11-01",
+      "electricity_cpi_yoy_avg_2015_2019": 0.52,
+      "pass": true
+    },
+    "electric_power_ip_yoy": 0.32,
+    "T8": {
+      "labour_share_2019Q4": 99.6,
+      "labour_share_latest": 93.3,
+      "latest": "2026-07-01",
+      "change": -6.3,
+      "pass": true
+    },
+    "real_median_weekly_earnings_growth_2019Q4_latest_pa": 0.32,
+    "T10": {
+      "us_gdppc_growth_2019_2025": 1.78,
+      "ca_gdppc_growth_2019_2025": 0.12,
+      "ca_as_pct_of_us_2019": 73.9,
+      "ca_as_pct_of_us_2025": 66.8,
+      "pass": true
+    },
+    "ca_labour_share_index": {
+      "2019Q4": 102.4,
+      "latest": 100.0,
+      "latest_date": "2026-07-01"
+    },
+    "china_share_us_imports_12m": {
+      "peak": 21.8,
+      "peak_date": "2016-02-01",
+      "latest": 7.8,
+      "latest_date": "2026-10-01",
+      "2017": 21.6
+    },
+    "mfg_construction": {
+      "latest_saar_bn": 168.6,
+      "latest": "2026-10-01",
+      "avg_2015_2019_bn": 77.4,
+      "ratio_vs_2015_2019": 2.18,
+      "peak_bn": 250.2,
+      "peak_date": "2024-09-01"
+    },
+    "mfg_employment_k": {
+      "2019-12": 12760,
+      "latest": 12697,
+      "latest_date": "2026-11-01"
+    },
+    "anchors": {
+      "us_2s10s_now": 14,
+      "us_2s10s_median_1990_2019": 117,
+      "us_2s10s_median_since_2000": 99,
+      "spread_now": 130,
+      "spread_max_since_2000": 158,
+      "spread_max_date": "2025-02-03",
+      "spread_median_since_2000": 23,
+      "usdcad_now_monthly": 1.419,
+      "usdcad_avg_2015_2019": 1.305,
+      "us10_now": 4.86,
+      "us10_date": "2026-12-14"
+    }
+  }
+}
